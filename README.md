@@ -4,9 +4,9 @@
 
 | If you are… | Start here | Try this |
 | --- | --- | --- |
-| A cashier or operator | [Explore the microsite](public/index.html) | Identify one unclear moment in the fictional checkout. |
+| A cashier or operator | [Try the sample checkout](https://potify-greenlight-pay.wile-e-coyot.chatgpt.site/#demo) | Open the $42.50 sample order, tap **Simulate payment**, then switch from **Customer** to **Merchant**. |
 | A researcher | [Review the demo controls](public/demo.js) | Compare how the different receipt views are presented. |
-| A developer | [Open the repository tree](docs/DIRECTORY.md) | Find the public microsite source and context. |
+| A developer | [Open the repository tree](docs/DIRECTORY.md) | Inspect the [microsite source](public/index.html) and its supporting files. |
 
 [Complete repository directory tree](docs/DIRECTORY.md)
 
